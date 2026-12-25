@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.so
+*.dll
+*.obj
+*.o
+*.npy
+*.npz
+*.part
+.venv/
+results/
+reports/
